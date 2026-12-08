@@ -1,0 +1,11 @@
+grafana_url               = "https://grafana.example.com"
+prometheus_datasource_uid = "prometheus"
+
+services = {
+  sample-api = {
+    job         = "sample-api"
+    environment = "dev"
+  }
+}
+
+# grafana_auth, slack_webhook_* 는 파일에 쓰지 말고 환경 변수(TF_VAR_*)로 넘긴다.
